@@ -4,6 +4,7 @@ module.exports = {
     // purgeLayersByDefault: true,
   },
   purge: [],
+  // darkMode:'class',
   target: 'relaxed',
   prefix: '',
   important: false,
@@ -16,6 +17,8 @@ module.exports = {
       xl: '1280px',
     },
     colors: {
+      // darkbg:'#090A13',
+      editorBackground: 'red',
       transparent: 'transparent',
       current: 'currentColor',
 
@@ -154,7 +157,10 @@ module.exports = {
       '56': '14rem',
       '64': '16rem',
     },
-    backgroundColor: theme => theme('colors'),
+    backgroundColor: theme => ({
+      ...theme('colors'),
+      dark:'#1a202c'
+    }),
     backgroundImage: {
       none: 'none',
       'gradient-to-t': 'linear-gradient(to top, var(--gradient-color-stops))',
