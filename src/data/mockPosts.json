@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend cards",
+    "description": "Flexbox is a powerful CSS layout module that allows you to create complex and responsive layouts with ease. It provides a flexible container model that can adapt to different screen sizes and handle dynamic content distribution. Whether you're building simple card layouts or complex navigation systems, flexbox offers elegant solutions.",
+    "tags": ["CSS", "HTML", "JavaScript"],
+    "color": "yellow",
+    "date": "2025-01-15"
+  },
+  {
+    "id": 2,
+    "title": "Language learning recommender",
+    "description": "In recent years, Python has become the go-to language for artificial intelligence and machine learning projects. Its simplicity, combined with powerful libraries like TensorFlow, PyTorch, and scikit-learn, makes it perfect for both beginners and experts. This article explores why Python dominates the AI landscape.",
+    "tags": ["Python", "AI", "Machine Learning"],
+    "color": "green",
+    "date": "2025-01-14"
+  },
+  {
+    "id": 3,
+    "title": "isleVR",
+    "description": "React has revolutionized front-end development with its component-based architecture and virtual DOM. But are you using it to its full potential? Learn about advanced patterns like render props, higher-order components, custom hooks, and performance optimization techniques that will take your React skills to the next level.",
+    "tags": ["React", "JavaScript", "Frontend"],
+    "color": "orange",
+    "date": "2025-01-13"
+  },
+  {
+    "id": 4,
+    "title": "B&B Chatbot",
+    "description": "Building a RESTful API is a fundamental skill for modern web developers. This comprehensive guide walks you through creating a production-ready API using Node.js and Express, covering authentication, error handling, database integration, testing strategies, and deployment best practices.",
+    "tags": ["Node.js", "Express", "API"],
+    "color": "pink",
+    "date": "2025-01-12"
+  },
+  {
+    "id": 5,
+    "title": "Understanding TypeScript Generics",
+    "description": "TypeScript generics allow you to create reusable components that work with multiple data types while maintaining type safety. This powerful feature enables you to write flexible, maintainable code without sacrificing the benefits of static typing.",
+    "tags": ["TypeScript", "JavaScript"],
+    "color": "yellow",
+    "date": "2025-01-11"
+  },
+  {
+    "id": 6,
+    "title": "Building Scalable Microservices",
+    "description": "Microservices architecture has become the standard for building large-scale applications. Learn how to design, implement, and deploy microservices using Docker, Kubernetes, and modern communication patterns like event-driven architecture and API gateways.",
+    "tags": ["Architecture", "Docker", "Kubernetes"],
+    "color": "green",
+    "date": "2025-01-10"
+  },
+  {
+    "id": 7,
+    "title": "CSS Grid vs Flexbox: When to Use What",
+    "description": "Both CSS Grid and Flexbox are powerful layout tools, but they excel in different scenarios. Grid is perfect for two-dimensional layouts, while Flexbox shines in one-dimensional arrangements. Understanding when to use each will make you a more efficient developer.",
+    "tags": ["CSS", "Web Design"],
+    "color": "orange",
+    "date": "2025-01-09"
+  },
+  {
+    "id": 8,
+    "title": "Introduction to GraphQL",
+    "description": "GraphQL is a query language for APIs that gives clients the power to ask for exactly what they need. Unlike REST, it allows you to fetch multiple resources in a single request, reducing over-fetching and under-fetching of data. Perfect for modern applications.",
+    "tags": ["GraphQL", "API", "Backend"],
+    "color": "pink",
+    "date": "2025-01-08"
+  },
+  {
+    "id": 9,
+    "title": "State Management in React: Redux vs Context",
+    "description": "Choosing the right state management solution is crucial for React applications. Redux offers predictable state containers with powerful debugging tools, while Context API provides a simpler, built-in solution. Learn when to use each approach.",
+    "tags": ["React", "Redux", "State Management"],
+    "color": "yellow",
+    "date": "2025-01-07"
+  },
+  {
+    "id": 10,
+    "title": "Securing Your Web Application",
+    "description": "Security should never be an afterthought. This guide covers essential security practices including XSS prevention, CSRF protection, SQL injection prevention, secure authentication, and HTTPS implementation. Protect your users and your application.",
+    "tags": ["Security", "Web Development"],
+    "color": "green",
+    "date": "2025-01-06"
+  },
+  {
+    "id": 11,
+    "title": "Mastering Async/Await in JavaScript",
+    "description": "Asynchronous programming can be challenging, but async/await syntax makes it much more manageable. Learn how to write clean, readable asynchronous code, handle errors effectively, and avoid common pitfalls like race conditions.",
+    "tags": ["JavaScript", "Async Programming"],
+    "color": "orange",
+    "date": "2025-01-05"
+  },
+  {
+    "id": 12,
+    "title": "Building Progressive Web Apps",
+    "description": "Progressive Web Apps combine the best of web and mobile applications. They're fast, reliable, and can work offline. Learn how to implement service workers, create app manifests, and optimize performance for a native-like experience.",
+    "tags": ["PWA", "Web Development", "Mobile"],
+    "color": "pink",
+    "date": "2025-01-04"
+  },
+  {
+    "id": 13,
+    "title": "Testing React Components with Jest",
+    "description": "Testing is essential for maintaining code quality. Jest, combined with React Testing Library, provides a powerful toolkit for writing unit and integration tests. Learn best practices for testing components, hooks, and user interactions.",
+    "tags": ["Testing", "Jest", "React"],
+    "color": "yellow",
+    "date": "2025-01-03"
+  },
+  {
+    "id": 14,
+    "title": "Optimizing Web Performance",
+    "description": "Every millisecond counts in web performance. Learn how to optimize your applications using techniques like code splitting, lazy loading, image optimization, caching strategies, and performance monitoring tools.",
+    "tags": ["Performance", "Optimization"],
+    "color": "green",
+    "date": "2025-01-02"
+  },
+  {
+    "id": 15,
+    "title": "Introduction to Web Accessibility",
+    "description": "Building accessible websites isn't just good practice—it's essential. Learn about WCAG guidelines, semantic HTML, ARIA attributes, keyboard navigation, and screen reader compatibility to make your sites usable for everyone.",
+    "tags": ["Accessibility", "Web Standards"],
+    "color": "orange",
+    "date": "2025-01-01"
+  },
+  {
+    "id": 16,
+    "title": "Docker for Developers",
+    "description": "Docker has revolutionized how we build and deploy applications. Learn containerization basics, creating Dockerfiles, managing containers, orchestrating with Docker Compose, and integrating Docker into your development workflow.",
+    "tags": ["Docker", "DevOps", "Containers"],
+    "color": "pink",
+    "date": "2024-12-31"
+  },
+  {
+    "id": 17,
+    "title": "Modern Authentication Strategies",
+    "description": "Authentication is critical for any application. Explore modern strategies including JWT tokens, OAuth 2.0, social login integration, multi-factor authentication, and session management best practices.",
+    "tags": ["Authentication", "Security", "Backend"],
+    "color": "yellow",
+    "date": "2024-12-30"
+  },
+  {
+    "id": 18,
+    "title": "CSS Animations and Transitions",
+    "description": "Bring your interfaces to life with CSS animations. Learn about keyframes, transitions, transforms, and performance considerations. Discover how to create smooth, performant animations that enhance user experience without sacrificing performance.",
+    "tags": ["CSS", "Animation", "UI/UX"],
+    "color": "green",
+    "date": "2024-12-29"
+  },
+  {
+    "id": 19,
+    "title": "Building Real-time Applications with WebSockets",
+    "description": "WebSockets enable bidirectional communication between clients and servers. Perfect for chat applications, live notifications, and collaborative tools. Learn how to implement WebSockets using Socket.io or native WebSocket APIs.",
+    "tags": ["WebSockets", "Real-time", "Node.js"],
+    "color": "orange",
+    "date": "2024-12-28"
+  },
+  {
+    "id": 20,
+    "title": "Git Best Practices for Teams",
+    "description": "Version control is essential for team collaboration. Learn Git workflows like GitFlow and trunk-based development, branching strategies, commit message conventions, code review processes, and handling merge conflicts effectively.",
+    "tags": ["Git", "Version Control", "Teamwork"],
+    "color": "pink",
+    "date": "2024-12-27"
+  }
+]
